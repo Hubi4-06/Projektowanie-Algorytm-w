@@ -1,0 +1,17 @@
+{
+    "key": "A",
+    "left": {
+        "key": "B",
+        "left": {
+            "key": "D",
+            "left": null,
+            "right": null
+        },
+        "right": null
+    },
+    "right": {
+        "key": "C",
+        "left": null,
+        "right": null
+    }
+}
